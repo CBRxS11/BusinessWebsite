@@ -260,6 +260,15 @@
     margin-top: 25px;
 }
 
+.review-disclaimer {
+    border-top: 1px solid rgba(23, 79, 69, 0.25);
+    margin-top: 18px;
+    padding-top: 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    font-style: italic;
+    opacity: 0.8;
+}
 /* =========================
    RESPONSIVE - HOME ONLY
    ========================= */
