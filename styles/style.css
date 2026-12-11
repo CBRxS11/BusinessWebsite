@@ -264,14 +264,15 @@ nav {
    ========================= */
 
 .sidebar {
-    position: absolute;
+    position: fixed;
     top: 70px;
     bottom: 0;
     left: 0;
     width: 69px;
+    height: calc(100vh - 70px);
     height: auto;
     background-color: var(--color-sidebar);
-    z-index: 5;
+    z-index: 11;
     overflow-x: hidden;
     overflow-y: auto;
 }
